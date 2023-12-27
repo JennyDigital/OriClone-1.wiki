@@ -1,0 +1,7 @@
+# Welcome to the OriClone-1 wiki!
+
+In the beginning, there was an idea, just a seed of an idea in fact.  Multimeter in hand, I set about making accurate documentation of the pin-out of the ULA, and before long the OriClone-1 was born.  I've made five of them, and Anestis has made one [See here](https://www.thingiverse.com/thing:6228328) as well.  He did a lovely case for his, but I have yet to finalize a case design of my own.
+
+If you choose to use his case, then use the earlier Keyboard PCB, for everyone else, I'd recommend the latest keyboard PCB.
+
+
