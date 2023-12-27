@@ -8,4 +8,6 @@ You may wish to substitute R23 for a wire link with version 2.32 to make the sou
 
 If using a 7805 regulator, use the biggest heat-sink that will fit in the case you choose and include an insulator between the regulator and the PCB, but if using an alternative switch mode regulator, beware of instability due to the output capacitance.  It could conceivably oscillate.
 
+**Watch this space.  I will be adding further information for debugging and keyboard build instructions!**
+
 Some people prefer to buy a 5V power supply, and if that is your route, then link the outermost two pads of the 7805 footprint to pass power directly from the jack to the circuitry. 
