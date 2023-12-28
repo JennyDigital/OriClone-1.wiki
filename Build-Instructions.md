@@ -11,5 +11,3 @@ IC9 (74F04) can also be a 74LS04, but the 'F' variant is _slightly_ better.
 If using a 7805 regulator, use the biggest heat-sink that will fit in the case you choose and include an insulator between the regulator and the PCB, but if using an alternative switch mode regulator, beware of instability due to the output capacitance.  It could conceivably oscillate.
 
 Some people prefer to buy a 5V power supply, and if that is your route, then link the outermost two pads of the 7805 footprint to pass power directly from the jack to the circuitry.
-
-**Watch this space.  I will be adding further information for debugging and keyboard build instructions!**
