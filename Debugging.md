@@ -8,7 +8,7 @@ If you have a good picture but not all the keys behave properly, ensure you have
 
 This [Schematic](https://github.com/JennyDigital/OriClone-1/blob/master/OriClone-1.pdf) should help with debugging, and as the OriClone-1 is very similar to the Atmos and Oric-1, the diagnostic flow chart in the official service manual will help somewhat, but the part designators will *not* be the same.
 
-To help with probing around, I have included a PDF of most of the various [pinouts](https://github.com/JennyDigital/OriClone-1/blob/OriClone-1-IC-Pinouts.pdf) on the OriClone-1 ICs 
+To help with probing around, I have included a PDF of most of the various [pinouts](https://github.com/JennyDigital/OriClone-1/blob/master/OriClone-1-IC-Pinouts.pdf) on the OriClone-1 ICs 
 
 P.S. Many bad chips run hotter than good ones, but don't touch the heatsink on the regulator if you have a small one to fit one of the standard cases for it'll be extremely hot.
 
