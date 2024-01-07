@@ -6,5 +6,13 @@ If you choose to use his case, then use the earlier Keyboard PCB, for everyone e
 
 ## The OriClone-1 Mainboard
 
+This is what the assembled mainboard should look like.
+
 ![The OriClone-1 Mainboard](https://github.com/JennyDigital/OriClone-1/wiki/media/OriClone-1.jpg)
 
+
+## The OriClone-1 Keyboard
+
+For those that intend to make their own keyboard, this is it, at least this is the current revision.  Take note that Custom Keycaps have yet to be designed for most of the keys.
+
+![The OriClone-1 Mainboard](https://github.com/JennyDigital/OriClone-1/wiki/media/OriClone-1-kb1.3c.jpg)
