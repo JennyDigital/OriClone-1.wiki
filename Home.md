@@ -13,6 +13,6 @@ This is what the assembled mainboard should look like.
 
 ## The OriClone-1 Keyboard
 
-For those that intend to make their own keyboard, this is it, at least this is the current revision.  Take note that Custom Keycaps have yet to be designed for most of the keys.
+For those that intend to make their own keyboard, this is it, at least this is the current revision.  Take note that Custom Keycaps have yet to be designed for most of the keys.  The paint-pen bled into the 3D printed keycaps a little, this is my fault and the many talented people out there that are better at these things will surely make a prettier effort.  If you make one and it looks gorgeous, be sure to tell me about it!
 
 ![The OriClone-1 Mainboard](https://github.com/JennyDigital/OriClone-1/wiki/media/OriClone-1-kb1.3c.jpg)
